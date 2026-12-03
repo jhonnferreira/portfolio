@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APURA — Jhon.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=Mona+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="project.css?v=5" />
+</head>
+<body>
+  <!-- Optical Liquid Glass SVG Displacement Filter for Top Navbar Capsule -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <filter
+        id="nav-liquid-glass"
+        filterUnits="objectBoundingBox"
+        primitiveUnits="objectBoundingBox"
+        x="0%"
+        y="0%"
+        width="100%"
+        height="100%"
+        color-interpolation-filters="sRGB"
+      >
+        <feImage
+          id="nav-glass-map"
+          href=""
+          x="0"
+          y="0"
+          width="1"
+          height="1"
+          preserveAspectRatio="none"
+          result="navMap"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="navMap"
+          scale="18"
+          xChannelSelector="R"
+          yChannelSelector="G"
+          result="navRefract"
+        />
+        <feGaussianBlur in="navRefract" stdDeviation="2.2" result="navBlur" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Fixed Minimalist Top Chrome (Custom Jhon. vector logo + Liquid Glass Nav) -->
+  <header class="case-header" id="caseHeader">
+    <a href="index.html#hero" class="nav-brand" id="navBrand" aria-label="Jhon. — Início">
+      <span class="nav-brand-layer nav-brand-layer--base">
+        <svg class="nav-brand-svg" viewBox="0 0 122 35" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g class="nav-brand-word" fill="currentColor">
+            <path d="M0 34.3802V27.0231H3.67854C4.99904 27.0231 5.95797 26.7401 6.55534 26.1742C7.15271 25.6083 7.4514 24.6651 7.4514 23.3446V0H16.9779V23.9577C16.9779 26.2528 16.5849 28.1864 15.7989 29.7584C15.0443 31.299 13.8967 32.4623 12.3561 33.2483C10.8155 34.0029 8.88194 34.3802 6.55534 34.3802H0Z"/>
+            <path d="M19.7346 34.3802V0H28.7423V12.922H29.1196C29.7484 11.35 30.7387 10.1867 32.0907 9.43215C33.4741 8.64614 35.0146 8.25313 36.7124 8.25313C37.9701 8.25313 39.1334 8.44177 40.2023 8.81906C41.3027 9.19635 42.2617 9.79372 43.0791 10.6112C43.8966 11.4286 44.5254 12.5133 44.9656 13.8653C45.4372 15.1858 45.673 16.7892 45.673 18.6757V34.3802H36.6653V20.6564C36.6653 19.5245 36.5395 18.5813 36.288 17.8268C36.0365 17.0408 35.6435 16.4591 35.109 16.0818C34.5745 15.7045 33.8513 15.5159 32.9396 15.5159C31.9964 15.5159 31.2103 15.736 30.5815 16.1761C29.9842 16.6163 29.5283 17.1665 29.2139 17.8268C28.8995 18.487 28.7423 19.163 28.7423 19.8547V34.3802H19.7346Z"/>
+            <path d="M59.9262 34.8518C57.9455 34.8518 56.1534 34.5688 54.5499 34.0029C52.9464 33.4055 51.563 32.5409 50.3997 31.4091C49.2364 30.2458 48.3404 28.8467 47.7116 27.2118C47.0828 25.5454 46.7684 23.659 46.7684 21.5525C46.7684 18.88 47.2714 16.5534 48.2775 14.5727C49.315 12.5919 50.8085 11.0513 52.7578 9.95092C54.7385 8.81906 57.128 8.25313 59.9262 8.25313C61.907 8.25313 63.6991 8.55182 65.3025 9.14919C66.906 9.71511 68.2894 10.5797 69.4527 11.743C70.616 12.8749 71.512 14.2583 72.1408 15.8932C72.7697 17.5281 73.0841 19.4145 73.0841 21.5525C73.0841 24.1935 72.5653 26.5201 71.5278 28.5323C70.5217 30.513 69.044 32.0693 67.0946 33.2012C65.1453 34.3016 62.7559 34.8518 59.9262 34.8518ZM59.9262 27.6362C60.7437 27.6362 61.4511 27.4318 62.0484 27.0231C62.6773 26.6144 63.1489 25.9699 63.4633 25.0895C63.8091 24.1777 63.982 22.9987 63.982 21.5525C63.982 20.452 63.8877 19.5246 63.6991 18.77C63.5104 17.984 63.2275 17.3552 62.8502 16.8835C62.5043 16.3805 62.0799 16.0189 61.5768 15.7989C61.1052 15.5788 60.555 15.4687 59.9262 15.4687C59.1088 15.4687 58.3856 15.6731 57.7568 16.0818C57.1594 16.4905 56.6878 17.1351 56.342 18.0154C56.0276 18.8957 55.8704 20.0748 55.8704 21.5525C55.8704 22.6529 55.9647 23.5961 56.1534 24.3821C56.342 25.1367 56.6092 25.7655 56.9551 26.2685C57.3324 26.7401 57.7725 27.086 58.2756 27.3061C58.7786 27.5262 59.3288 27.6362 59.9262 27.6362Z"/>
+            <path d="M74.2347 34.3802V8.72474H82.9123L83.2424 12.922H83.6197C84.2485 11.35 85.2389 10.1867 86.5908 9.43215C87.9742 8.64614 89.5148 8.25313 91.2126 8.25313C92.4702 8.25313 93.6335 8.44177 94.7025 8.81906C95.8029 9.19635 96.7618 9.79372 97.5793 10.6112C98.3967 11.4286 99.0255 12.5133 99.4657 13.8653C99.9373 15.1858 100.173 16.7892 100.173 18.6757V34.3802H91.1654V20.6564C91.1654 19.5245 91.0396 18.5813 90.7881 17.8268C90.5366 17.0408 90.1436 16.4591 89.6091 16.0818C89.0746 15.7045 88.3515 15.5159 87.4397 15.5159C86.4965 15.5159 85.7105 15.736 85.0817 16.1761C84.4843 16.6163 84.0284 17.1665 83.714 17.8268C83.3996 18.487 83.2424 19.163 83.2424 19.8547V34.3802H74.2347Z"/>
+          </g>
+          <path class="nav-brand-dot" d="M114.086 34.8518C111.933 34.8518 110.19 34.2367 108.857 33.0065C107.525 31.7764 106.858 30.1362 106.858 28.0859C106.858 26.0357 107.525 24.3955 108.857 23.1653C110.19 21.9351 111.933 21.3201 114.086 21.3201C116.238 21.3201 117.981 21.9351 119.314 23.1653C120.646 24.3955 121.313 26.0357 121.313 28.0859C121.313 30.1362 120.646 31.7764 119.314 33.0065C117.981 34.2367 116.238 34.8518 114.086 34.8518Z" fill="#FF5A1F"/>
+        </svg>
+      </span>
+      <span class="nav-brand-layer nav-brand-layer--contrast" id="navBrandContrast" aria-hidden="true">
+        <svg class="nav-brand-svg" viewBox="0 0 122 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g class="nav-brand-word" fill="currentColor">
+            <path d="M0 34.3802V27.0231H3.67854C4.99904 27.0231 5.95797 26.7401 6.55534 26.1742C7.15271 25.6083 7.4514 24.6651 7.4514 23.3446V0H16.9779V23.9577C16.9779 26.2528 16.5849 28.1864 15.7989 29.7584C15.0443 31.299 13.8967 32.4623 12.3561 33.2483C10.8155 34.0029 8.88194 34.3802 6.55534 34.3802H0Z"/>
+            <path d="M19.7346 34.3802V0H28.7423V12.922H29.1196C29.7484 11.35 30.7387 10.1867 32.0907 9.43215C33.4741 8.64614 35.0146 8.25313 36.7124 8.25313C37.9701 8.25313 39.1334 8.44177 40.2023 8.81906C41.3027 9.19635 42.2617 9.79372 43.0791 10.6112C43.8966 11.4286 44.5254 12.5133 44.9656 13.8653C45.4372 15.1858 45.673 16.7892 45.673 18.6757V34.3802H36.6653V20.6564C36.6653 19.5245 36.5395 18.5813 36.288 17.8268C36.0365 17.0408 35.6435 16.4591 35.109 16.0818C34.5745 15.7045 33.8513 15.5159 32.9396 15.5159C31.9964 15.5159 31.2103 15.736 30.5815 16.1761C29.9842 16.6163 29.5283 17.1665 29.2139 17.8268C28.8995 18.487 28.7423 19.163 28.7423 19.8547V34.3802H19.7346Z"/>
+            <path d="M59.9262 34.8518C57.9455 34.8518 56.1534 34.5688 54.5499 34.0029C52.9464 33.4055 51.563 32.5409 50.3997 31.4091C49.2364 30.2458 48.3404 28.8467 47.7116 27.2118C47.0828 25.5454 46.7684 23.659 46.7684 21.5525C46.7684 18.88 47.2714 16.5534 48.2775 14.5727C49.315 12.5919 50.8085 11.0513 52.7578 9.95092C54.7385 8.81906 57.128 8.25313 59.9262 8.25313C61.907 8.25313 63.6991 8.55182 65.3025 9.14919C66.906 9.71511 68.2894 10.5797 69.4527 11.743C70.616 12.8749 71.512 14.2583 72.1408 15.8932C72.7697 17.5281 73.0841 19.4145 73.0841 21.5525C73.0841 24.1935 72.5653 26.5201 71.5278 28.5323C70.5217 30.513 69.044 32.0693 67.0946 33.2012C65.1453 34.3016 62.7559 34.8518 59.9262 34.8518ZM59.9262 27.6362C60.7437 27.6362 61.4511 27.4318 62.0484 27.0231C62.6773 26.6144 63.1489 25.9699 63.4633 25.0895C63.8091 24.1777 63.982 22.9987 63.982 21.5525C63.982 20.452 63.8877 19.5246 63.6991 18.77C63.5104 17.984 63.2275 17.3552 62.8502 16.8835C62.5043 16.3805 62.0799 16.0189 61.5768 15.7989C61.1052 15.5788 60.555 15.4687 59.9262 15.4687C59.1088 15.4687 58.3856 15.6731 57.7568 16.0818C57.1594 16.4905 56.6878 17.1351 56.342 18.0154C56.0276 18.8957 55.8704 20.0748 55.8704 21.5525C55.8704 22.6529 55.9647 23.5961 56.1534 24.3821C56.342 25.1367 56.6092 25.7655 56.9551 26.2685C57.3324 26.7401 57.7725 27.086 58.2756 27.3061C58.7786 27.5262 59.3288 27.6362 59.9262 27.6362Z"/>
+            <path d="M74.2347 34.3802V8.72474H82.9123L83.2424 12.922H83.6197C84.2485 11.35 85.2389 10.1867 86.5908 9.43215C87.9742 8.64614 89.5148 8.25313 91.2126 8.25313C92.4702 8.25313 93.6335 8.44177 94.7025 8.81906C95.8029 9.19635 96.7618 9.79372 97.5793 10.6112C98.3967 11.4286 99.0255 12.5133 99.4657 13.8653C99.9373 15.1858 100.173 16.7892 100.173 18.6757V34.3802H91.1654V20.6564C91.1654 19.5245 91.0396 18.5813 90.7881 17.8268C90.5366 17.0408 90.1436 16.4591 89.6091 16.0818C89.0746 15.7045 88.3515 15.5159 87.4397 15.5159C86.4965 15.5159 85.7105 15.736 85.0817 16.1761C84.4843 16.6163 84.0284 17.1665 83.714 17.8268C83.3996 18.487 83.2424 19.163 83.2424 19.8547V34.3802H74.2347Z"/>
+          </g>
+          <path class="nav-brand-dot" d="M114.086 34.8518C111.933 34.8518 110.19 34.2367 108.857 33.0065C107.525 31.7764 106.858 30.1362 106.858 28.0859C106.858 26.0357 107.525 24.3955 108.857 23.1653C110.19 21.9351 111.933 21.3201 114.086 21.3201C116.238 21.3201 117.981 21.9351 119.314 23.1653C120.646 24.3955 121.313 26.0357 121.313 28.0859C121.313 30.1362 120.646 31.7764 119.314 33.0065C117.981 34.2367 116.238 34.8518 114.086 34.8518Z" fill="#0F0E0E"/>
+        </svg>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="index.html#galleryStage" class="nav-link is-active">Projetos</a>
+      <a href="index.html#contact" class="nav-link">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Horizontal Editorial Gallery Stage (Desktop: vertical scroll -> horizontal glide; Mobile: vertical stack) -->
+  <div class="case-viewport" id="caseViewport">
+    <main class="case-stage" id="caseStage" aria-label="Estudo de caso do projeto">
+      <!-- Opening Intro Columns (2-column AVEA editorial rhythm so Panel 1 enters boldly at 0%) -->
+      <section class="case-intro" id="caseIntro">
+        <div class="case-intro-col case-intro-col--primary">
+          <h1 class="case-eyebrow" id="caseTitle">APURA</h1>
+          <p class="case-desc" id="caseSummary">
+            Plataforma de precificação e inteligência operacional para oficinas — traduzindo custos, capacidade produtiva e margem em decisões claras no dia a dia.
+          </p>
+        </div>
+
+        <div class="case-intro-col case-intro-col--solutions">
+          <h2 class="case-eyebrow">SOLUÇÕES</h2>
+          <p class="case-desc" id="caseSolutions">
+            Pesquisa de Produto, Arquitetura de Informação, UX/UI Design, Design System, Visualização de Dados, Prototipação Interativa.
+          </p>
+          <p class="case-meta-line" id="caseMeta">2026 — Produto Digital (SaaS)</p>
+        </div>
+      </section>
+
+      <!-- Asymmetric Architectural Media Rail (Populated / enhanced by project.js per project) -->
+      <div class="case-rail" id="caseRail">
+        <!-- Panel 1: Atmospheric Opening Display Frame (Medium-Wide) -->
+        <article class="case-panel case-panel--hero-cover">
+          <div class="panel-stage panel-stage--petrol">
+            <img
+              class="panel-ambient-img"
+              src="assets/apura.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <div class="panel-hero-overlay">
+              <span class="panel-hero-kicker">PRODUTO DIGITAL · 01</span>
+              <span class="panel-hero-wordmark">APURA</span>
+              <span class="panel-hero-caption">PRECIFICAÇÃO REAL · CLAREZA OPERACIONAL</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Panel 2: Full Ecosystem Showcase (Medium-Wide) -->
+        <article class="case-panel case-panel--landscape">
+          <div class="panel-stage panel-stage--mist">
+            <img
+              class="panel-mockup panel-mockup--full"
+              src="assets/apura.png"
+              alt="Visão completa da plataforma APURA com painel principal, composição de preço e guia de configuração"
+            />
+          </div>
+        </article>
+
+        <!-- Panel 3: Dashboard KPIs & Evolution Chart Focus (Medium-Wide) -->
+        <article class="case-panel case-panel--landscape">
+          <div class="panel-stage panel-stage--slate">
+            <div class="panel-crop-window panel-crop-window--dashboard">
+              <img
+                src="assets/apura.png"
+                alt="Detalhe dos cartões de custo real, preço sugerido, ponto de equilíbrio e evolução mensal do APURA"
+              />
+            </div>
+          </div>
+        </article>
+
+        <!-- Panel 4: Taller Architectural Break — Editorial Narrative & Impact -->
+        <article class="case-panel case-panel--medium-tall">
+          <div class="panel-stage panel-stage--editorial-dark">
+            <div class="editorial-card-top">
+              <span class="editorial-tag">O DESAFIO</span>
+              <p class="editorial-statement">
+                O design não molda a oficina ao sistema — ele dobra o sistema até caber na rotina real de quem opera.
+              </p>
+            </div>
+            <div class="editorial-metrics">
+              <div class="editorial-metric">
+                <span class="editorial-metric-label">CUSTO REAL / HORA</span>
+                <span class="editorial-metric-value">R$ 118,40</span>
+                <span class="editorial-metric-note">Visibilidade imediata de hora produtiva</span>
+              </div>
+              <div class="editorial-metric">
+                <span class="editorial-metric-label">PREÇO SUGERIDO</span>
+                <span class="editorial-metric-value editorial-metric-value--accent">R$ 138,56</span>
+                <span class="editorial-metric-note">Impostos e margem desejável já integrados</span>
+              </div>
+              <div class="editorial-metric">
+                <span class="editorial-metric-label">CAPACIDADE ÚTIL</span>
+                <span class="editorial-metric-value">542,1 h</span>
+                <span class="editorial-metric-note">70% da capacidade mensal vendável</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Panel 5: Tallest Near-Full-Height Focal Showcase (AVEA Signature Vertical Beat) -->
+        <article class="case-panel case-panel--tall">
+          <div class="panel-stage panel-stage--cloud">
+            <div class="tall-stack">
+              <div class="tall-stack-card tall-stack-card--top">
+                <div class="panel-crop-window panel-crop-window--top-bar">
+                  <img
+                    src="assets/apura.png"
+                    alt="Cabeçalho executivo e cartões de indicadores do APURA"
+                  />
+                </div>
+              </div>
+              <div class="tall-stack-row">
+                <div class="tall-stack-card tall-stack-card--donut">
+                  <div class="panel-crop-window panel-crop-window--donut">
+                    <img
+                      src="assets/apura.png"
+                      alt="Detalhe da formação de preço em gráfico de rosca"
+                    />
+                  </div>
+                </div>
+                <div class="tall-stack-card tall-stack-card--onboard">
+                  <div class="panel-crop-window panel-crop-window--onboard">
+                    <img
+                      src="assets/apura.png"
+                      alt="Fluxo guiado de primeiros passos: o que você vai precisar"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Panel 6: High-Contrast Dark Frame (AVEA Signature Panel 6 Beat) -->
+        <article class="case-panel case-panel--dark-pair">
+          <div class="panel-stage panel-stage--obsidian">
+            <div class="obsidian-pair">
+              <div class="obsidian-frame obsidian-frame--left">
+                <div class="panel-crop-window panel-crop-window--left-col">
+                  <img
+                    src="assets/apura.png"
+                    alt="Módulos compactos de composição e horas vendáveis no mês"
+                  />
+                </div>
+              </div>
+              <div class="obsidian-frame obsidian-frame--right">
+                <div class="panel-crop-window panel-crop-window--onboard">
+                  <img
+                    src="assets/apura.png"
+                    alt="Cartão de onboarding guiado em 4 etapas do APURA"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Panel 7: Extra-Wide Closing Spread — System Foundations & Market Benchmark -->
+        <article class="case-panel case-panel--wide">
+          <div class="panel-stage panel-stage--stone">
+            <div class="closing-spread">
+              <div class="closing-spread-ui">
+                <div class="panel-crop-window panel-crop-window--benchmark">
+                  <img
+                    src="assets/apura.png"
+                    alt="Comparativo de referência de mercado e faixa de preço competitiva"
+                  />
+                </div>
+              </div>
+              <div class="closing-spread-tokens">
+                <span class="tokens-eyebrow">SISTEMA VISUAL · APURA</span>
+                <div class="token-swatches">
+                  <div class="token-swatch">
+                    <span class="swatch-dot" style="background: #0e2d32;"></span>
+                    <span class="swatch-meta"><strong>Petrol Ink</strong><small>#0E2D32</small></span>
+                  </div>
+                  <div class="token-swatch">
+                    <span class="swatch-dot" style="background: #d85a1a;"></span>
+                    <span class="swatch-meta"><strong>Margem</strong><small>#D85A1A</small></span>
+                  </div>
+                  <div class="token-swatch">
+                    <span class="swatch-dot" style="background: #179b68;"></span>
+                    <span class="swatch-meta"><strong>Faixa Ideal</strong><small>#179B68</small></span>
+                  </div>
+                  <div class="token-swatch">
+                    <span class="swatch-dot" style="background: #f5f7f7; border: 1px solid rgba(15,14,14,0.12);"></span>
+                    <span class="swatch-meta"><strong>Surface</strong><small>#F5F7F7</small></span>
+                  </div>
+                </div>
+                <p class="tokens-note">
+                  Hierarquia modular pensada para leitura rápida em ambiente de oficina: números em primeiro plano, contexto secundário silencioso e feedback de mercado sem ruído.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Closing Next-Project & Contact Block -->
+      <section class="case-outro" id="caseOutro">
+        <a href="project.html?p=the-art-of-touch" class="case-next-link" id="caseNextLink">
+          <span>PRÓXIMO PROJETO</span>
+          <span class="case-next-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="index.html#contact" class="case-contact-cta">
+          <span>VAMOS CONVERSAR</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <!-- Fixed Bottom Scroll Progress Counter (0% -> 100%, gliding horizontally like AVEA) -->
+  <div class="case-progress" id="caseProgress" aria-hidden="true">
+    <span class="case-progress-hint" id="caseScrollHint">ROLE PARA EXPLORAR</span>
+    <span class="case-progress-pct" id="casePct">0%</span>
+  </div>
+
+  <!-- Velocity-Reactive High-Contrast Optical Mouse Circle (100px rest, #ff5a1f -> #3F0066 hover) -->
+  <div class="hero-cursor hero-cursor--invert" id="caseCursorInvert" aria-hidden="true"></div>
+  <div class="hero-cursor hero-cursor--tint" id="caseCursorTint" aria-hidden="true"></div>
+
+  <script src="project.js?v=3"></script>
+</body>
+</html>
