@@ -66,7 +66,7 @@
     const key = (params.get('p') || 'apura').toLowerCase();
     const project = PROJECTS[key] || PROJECTS.apura;
 
-    document.title = `${project.title} — Jhon.`;
+    document.title = `${project.title} — Jhon. Portfólio`;
 
     const titleEl = document.getElementById('caseTitle');
     const summaryEl = document.getElementById('caseSummary');
