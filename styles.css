@@ -342,9 +342,9 @@ body {
 }
 
 /* Responsive calligraphic ribbon matching BOTH ATUALMINAS Figma frames seamlessly:
-   - Compact / Standard screens (<= 1115px, ATUALMINAS TELA MENOR): 122.2% width centered
+   - Compact / Standard screens (<= 1115px, ATUALMINAS TELA MENOR): 110.0% width centered
    - Mid desktop (1116px .. 1704px): smooth linear interpolation to ATUALMINAS wide framing
-   - Wide screens (>= 1705px, ATUALMINAS): 117.3% width with -2.5% horizontal framing */
+   - Wide screens (>= 1705px, ATUALMINAS): 116.9% width centered */
 .hero-ribbon-wrap {
   position: relative;
   width: 100%;
@@ -360,22 +360,22 @@ body {
 .hero-ribbon-svg {
   display: block;
   flex-shrink: 0;
-  width: 122.2%;
+  width: 110.0%;
   height: auto;
   transform: translateX(0);
 }
 
 @media (min-width: 1116px) and (max-width: 1704px) {
   .hero-ribbon-svg {
-    width: calc(156px + 108.14cqi);
-    transform: translateX(calc((100cqi - 1115px) * -0.042));
+    width: calc(-222.7px + 129.97cqi);
+    transform: translateX(0);
   }
 }
 
 @media (min-width: 1705px) {
   .hero-ribbon-svg {
-    width: 117.3%;
-    transform: translateX(-2.5%);
+    width: 116.9%;
+    transform: translateX(0);
   }
 }
 
@@ -538,7 +538,7 @@ body {
   }
 
   .hero-ribbon-svg {
-    width: 122.2%;
+    width: 110.0%;
     height: auto;
     transform: translateX(0);
   }
@@ -560,7 +560,7 @@ body {
   }
 
   .hero-ribbon-svg {
-    width: 128%;
+    width: 120%;
     transform: translateX(0);
   }
 
