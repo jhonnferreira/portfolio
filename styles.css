@@ -341,10 +341,10 @@ body {
   --hu: min(calc(100cqi / 1115), calc(100svh / 836));
 }
 
-/* Responsive calligraphic ribbon matching BOTH Figma frames seamlessly with zero blow-up or jumps:
-   - Compact / Standard screens (<= 1115px, Figma 0:154): 125.2% width + +2.4% optical center shift
-   - Mid desktop (1116px .. 1704px): smooth linear interpolation from 0:154 (1395px) -> 115:85 (1758px)
-   - Wide screens (>= 1705px, Figma 115:85): 103.1% width centered revealing full sweeping tails */
+/* Responsive calligraphic ribbon matching BOTH ATUALMINAS Figma frames seamlessly:
+   - Compact / Standard screens (<= 1115px, ATUALMINAS TELA MENOR): 122.2% width centered
+   - Mid desktop (1116px .. 1704px): smooth linear interpolation to ATUALMINAS wide framing
+   - Wide screens (>= 1705px, ATUALMINAS): 117.3% width with -2.5% horizontal framing */
 .hero-ribbon-wrap {
   position: relative;
   width: 100%;
@@ -360,22 +360,22 @@ body {
 .hero-ribbon-svg {
   display: block;
   flex-shrink: 0;
-  width: 125.2%;
+  width: 122.2%;
   height: auto;
-  transform: translateX(2.4%);
+  transform: translateX(0);
 }
 
 @media (min-width: 1116px) and (max-width: 1704px) {
   .hero-ribbon-svg {
-    width: calc(709px + 61.53cqi);
-    transform: translateX(calc((1705px - 100cqi) * 0.045));
+    width: calc(156px + 108.14cqi);
+    transform: translateX(calc((100cqi - 1115px) * -0.042));
   }
 }
 
 @media (min-width: 1705px) {
   .hero-ribbon-svg {
-    width: 103.1%;
-    transform: translateX(0);
+    width: 117.3%;
+    transform: translateX(-2.5%);
   }
 }
 
@@ -538,9 +538,9 @@ body {
   }
 
   .hero-ribbon-svg {
-    width: 125.2%;
+    width: 122.2%;
     height: auto;
-    transform: translateX(2.4%);
+    transform: translateX(0);
   }
 
   .hero-content {
@@ -560,8 +560,8 @@ body {
   }
 
   .hero-ribbon-svg {
-    width: 132%;
-    transform: translateX(2%);
+    width: 128%;
+    transform: translateX(0);
   }
 
   .hero-title {

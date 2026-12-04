@@ -261,7 +261,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     0a. Hero Dashed PATH_TRIM Calligraphic Ribbon (Vector 13188)
+     0a. Hero Dashed PATH_TRIM Calligraphic Ribbon (Vector 13189)
          Solid #D5D5D5 base + tapered soft-edged dark striped wave gliding left -> right
          Enters completely from off-path on the left and exits smoothly past the right tip
      ------------------------------------------------------------------------ */
@@ -272,11 +272,10 @@
     const totalLen = pathEl.getTotalLength();
     if (!totalLen || !Number.isFinite(totalLen)) return;
 
-    // Constant 5.2u stripe pitch with smooth tapered density at leading & trailing edges
-    // (0.35u hairlines -> 2.6u full stripes -> 0.35u hairlines) so both ends melt softly
-    const pitch = 5.2;
+    // Constant 5.8u stripe pitch proportioned to stroke-width 49.6083 with smooth tapered ends
+    const pitch = 5.8;
     const maxDash = pitch * 0.5;
-    const minDash = 0.35;
+    const minDash = 0.4;
     const segmentLen = totalLen * 0.088;
     const dashCount = Math.max(16, Math.round(segmentLen / pitch));
     const taperCount = Math.min(22, Math.floor(dashCount * 0.3));
@@ -304,17 +303,16 @@
       }
     }
 
-    // Trailing gap strictly longer than totalLen guarantees a clean single wave
-    // entering completely from off the left end and exiting completely past the right end
-    const trailingGap = Number((totalLen + 120).toFixed(3));
+    // Trailing gap strictly longer than totalLen guarantees a single wave
+    const trailingGap = Number((totalLen + 140).toFixed(3));
     parts.push(trailingGap);
 
     pathEl.setAttribute('stroke-dasharray', parts.join(' '));
-    // Vector 13188 path runs right (s=0) -> left (s=totalLen):
-    // dashoffset = -totalLen puts the wave completely past the left tip,
-    // dashoffset = +occupied puts the wave completely past the right tip.
-    pathEl.style.setProperty('--hero-trim-start', `${(-totalLen).toFixed(3)}`);
-    pathEl.style.setProperty('--hero-trim-end', `${occupied.toFixed(3)}`);
+    // Vector 13189 path runs LEFT (s=0) -> RIGHT (s=totalLen):
+    // dashoffset = +occupied places the wave completely off the left start,
+    // dashoffset = -totalLen moves the wave smoothly LEFT -> RIGHT and completely past the right tip.
+    pathEl.style.setProperty('--hero-trim-start', `${occupied.toFixed(3)}`);
+    pathEl.style.setProperty('--hero-trim-end', `${(-totalLen).toFixed(3)}`);
   }
 
   /* ------------------------------------------------------------------------
